@@ -113,6 +113,13 @@ h4 {
 .col-xl-4 {
   width: 27%;
 }
+.col-xl-5 {
+   display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+
 
 .main-cent {
   display: flex;
@@ -453,4 +460,30 @@ h4 {
     flex: 0 0 100%;
     max-width: 100%;
   }
+}
+
+
+.neos_row {
+  display: flex;
+  justify-content: center;
+}
+
+.neos_col {
+  display: flex;
+  justify-content: center;
+}
+
+.neos_card {
+  width: 100%;
+  max-width: 320px;
+}
+
+
+.neos_body {
+  min-height: 180px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }

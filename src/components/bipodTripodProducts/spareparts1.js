@@ -27,7 +27,7 @@ const SPARE1 = function () {
                         <div className="col-xl-2 col-md-4 col-sm-6 mt-3 anime-2 center-card">
                             <div className="card home_card">
                                 <div className="card-body" style={{ textAlign: "center" }}>
-                                    <a href="https://drive.google.com/drive/folders/1hGRdPPFC17I5sWbpK_CyS708hN22PHK0" target="_blank" rel="noreferrer">
+                                    <a href="https://drive.google.com/drive/folders/1EnNXaX8TBDoRJh1l1RBxTN71kAIfoExS?usp=drive_link" target="_blank" rel="noreferrer">
                                         <img height="100px" width="100px" src="./images/s1.jpg" alt="Unleashed" />
                                     </a>
                                     <h4 className="card-title">PRODUCT PICS </h4>
@@ -37,7 +37,7 @@ const SPARE1 = function () {
                         <div className="col-xl-2 col-md-4 col-sm-6 mt-3 anime-2 center-card">
                             <div className="card home_card">
                                 <div className="card-body" style={{ textAlign: "center" }}>
-                                    <a href="https://drive.google.com/drive/folders/1xN1So1LsE809DAtnViioDO777pv6-RrX" target="_blank" rel="noreferrer">
+                                    <a href="https://drive.google.com/drive/folders/1BUS5_Gj1mJlCGeWIsrLy7PNTCx6MB6iP?usp=drive_link" target="_blank" rel="noreferrer">
                                         <img height="100px" width="100px" src="./images/excel.png" alt="B2B Portal" />
                                     </a>
                                     <h4 className="card-title">SPECS SHEET </h4>
@@ -57,7 +57,7 @@ const SPARE1 = function () {
                         <div className="col-xl-2 col-md-4 col-sm-6 mt-3 anime-2 center-card">
                             <div className="card home_card">
                                 <div className="card-body" style={{ textAlign: "center" }}>
-                                    <a href="https://drive.google.com/drive/folders/1awjbIR6XZVv73C51W8kYVTUHuNVzU9Eo" target="_blank" rel="noreferrer">
+                                    <a href="https://drive.google.com/drive/folders/1wtGZOUWHmhsTCuW-ihQ3ypjotIQ-8zOc?usp=drive_link" target="_blank" rel="noreferrer">
                                         <img height="100px" width="100px" src="./images/b2b.png" alt="B2B Portal" />
                                     </a>
                                     <h4 className="card-title">B2B PICS</h4>
@@ -69,7 +69,7 @@ const SPARE1 = function () {
                             
                             <div className="card home_card">
                                 <div className="card-body" style={{ textAlign: "center" }}>
-                                    <a href="https://drive.google.com/drive/folders/14vdlckUtowgvJAVNgpf0xdKQxEs6ZIuo" target="_blank" rel="noreferrer">
+                                    <a href="https://drive.google.com/drive/folders/1r3rXn6ttT1EWzBPt0KwG0-VdAZqNQFuY?usp=drive_link" target="_blank" rel="noreferrer">
                                  
                                         <img height="100px" width="100px" src="./images/um.jpg" alt="B2B Portal" />
                                   
@@ -94,7 +94,7 @@ const SPARE1 = function () {
                          <div className="col-xl-2 col-md-4 col-sm-6 mt-3 anime-2 center-card">
                             <div className="card home_card">
                                 <div className="card-body" style={{ textAlign: "center" }}>
-                       <a href="https://drive.google.com/drive/folders/1k2p9vbmWT7jl1DhPGzddpOC4_e2i14gf" target="_blank" rel="noreferrer">
+                       <a href="https://drive.google.com/drive/folders/1gYPUH5G0KlaUFTnmV7Cs-1x3nI9hgZH6?usp=drive_link" target="_blank" rel="noreferrer">
                                         <img height="100px" width="100px" src="./images/smp.jpg" alt="B2B Portal" />
                                 </a> 
                                     <h4 className="card-title">SOCIAL MEDIA POSTERS </h4>

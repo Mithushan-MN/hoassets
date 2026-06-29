@@ -36,7 +36,7 @@ const HomePageGrid = function () {
                         <div className="col-xl-6 col-md-6 col-sm-6 mt-3 anime-2 center-card">
                             <div className="card home_card">
                                 <div className="card-body" style={{ textAlign: "center" }}>
-                                       <a href="https://huntsmanoptics.com/wp-content/uploads/2026/03/HikMicro-A3-Doublefold-AUSTRALIA-09-03-2026-1-1.pdf" target="_blank" rel="noreferrer">
+                                       <a href="https://huntsmanoptics.com/wp-content/uploads/2026/05/AU-Bifold.pdf" target="_blank" rel="noreferrer">
                                         <img height="100px" width="100px" src="./images/trw.webp" alt="B2B Portal" />
                                     </a>
                                     <h4 className="card-title">BIFOLD AUS </h4>
@@ -47,7 +47,7 @@ const HomePageGrid = function () {
                          <div className="col-xl-6 col-md-6 col-sm-6 mt-3 anime-2 center-card">
                             <div className="card home_card">
                                 <div className="card-body" style={{ textAlign: "center" }}>
-                                       <a href="https://huntsmanoptics.com/wp-content/uploads/2026/04/New-Zealand-Trifold-01-04-2026.pdf" target="_blank" rel="noreferrer">
+                                       <a href="https://huntsmanoptics.com/wp-content/uploads/2026/05/NZ-Scopes-Bifold.pdf" target="_blank" rel="noreferrer">
                                         <img height="100px" width="100px" src="./images/tr.jpg" alt="B2B Portal" />
                                 </a> 
                                     <h4 className="card-title">TRIFOLD NZ </h4>
@@ -61,48 +61,53 @@ const HomePageGrid = function () {
                  </div>
 
 
-                 <div className="cent">
-                    <div className="markett">
-                    <h2 className="underr">NEOS </h2>
-                    <hr style={{ margin: "0",borderTop:"5px solid #ddd" }}></hr>
-                    <div className="row no-gutters mt-5 home_row">
+                {/* NEOS */}
+                <div className="cent">
+    <div className="markett">
+    <h2 className="underr">NEOS </h2>
+    <hr style={{ margin: "0",borderTop:"5px solid #ddd" }}></hr>
 
-                        <div className="col-xl-6 col-md-6 col-sm-6 mt-3 anime-2 center-card">
-                            <div className="card home_card">
-                                <div className="card-body" style={{ textAlign: "center" }}>
-                                       <a href="https://huntsmanoptics.com/wp-content/uploads/2026/03/HikMicro-A3-Doublefold-AUSTRALIA-09-03-2026-1-1.pdf" target="_blank" rel="noreferrer">
-                                        <img height="100px" width="100px" src="./images/trw.webp" alt="B2B Portal" />
-                                    </a>
-                                    <h4 className="card-title">NE25 </h4>
-                                </div>
-                            </div>
-                        </div>
+    <div className="row no-gutters mt-5 home_row neos_row">
 
-                         <div className="col-xl-6 col-md-6 col-sm-6 mt-3 anime-2 center-card">
-                            <div className="card home_card">
-                                <div className="card-body" style={{ textAlign: "center" }}>
-                                       <a href="https://huntsmanoptics.com/wp-content/uploads/2026/04/New-Zealand-Trifold-01-04-2026.pdf" target="_blank" rel="noreferrer">
-                                        <img height="100px" width="100px" src="./images/tr.jpg" alt="B2B Portal" />
-                                </a> 
-                                    <h4 className="card-title">NH25 </h4>
-                                </div>
-                            </div>
-                        </div>
-                         <div className="col-xl-6 col-md-6 col-sm-6 mt-3 anime-2 center-card">
-                            <div className="card home_card">
-                                <div className="card-body" style={{ textAlign: "center" }}>
-                                       <a href="https://huntsmanoptics.com/wp-content/uploads/2026/04/New-Zealand-Trifold-01-04-2026.pdf" target="_blank" rel="noreferrer">
-                                        <img height="100px" width="100px" src="./images/tr.jpg" alt="B2B Portal" />
-                                </a> 
-                                    <h4 className="card-title">NH35 </h4>
-                                </div>
-                            </div>
-                        </div>
-                       
-                      
-                    </div>
+        <div className="col-xl-4 col-md-6 col-sm-6 mt-3 anime-2 center-card neos_col">
+            <div className="card home_card neos_card">
+                <div className="card-body neos_body" style={{ textAlign: "center" }}>
+                       <Link to='./ne25'>
+                        <img height="100px" width="100px" src="./images/ne25.png" alt="B2B Portal" />
+                    </Link>
+                    <h4 className="card-title">NE25 </h4>
                 </div>
-                 </div>
+            </div>
+        </div>
+
+         <div className="col-xl-4 col-md-6 col-sm-6 mt-3 anime-2 center-card neos_col">
+            <div className="card home_card neos_card">
+                <div className="card-body neos_body" style={{ textAlign: "center" }}>
+                       <Link to='./nh25l'>
+                        <img height="100px" width="100px" src="./images/nh25.png" alt="B2B Portal" />
+                </Link> 
+                    <h4 className="card-title">NH25L </h4>
+                </div>
+            </div>
+        </div>
+
+         <div className="col-xl-4 col-md-6 col-sm-6 mt-3 anime-2 center-card neos_col">
+            <div className="card home_card neos_card">
+                <div className="card-body neos_body" style={{ textAlign: "center" }}>
+                       <Link to='./nh35l'>
+                        <img height="100px" width="100px" src="./images/nh35.png" alt="B2B Portal" />
+                </Link> 
+                    <h4 className="card-title">NH35 </h4>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+</div>
+                 
+
+
 
 
                 {/* STELLAR */}

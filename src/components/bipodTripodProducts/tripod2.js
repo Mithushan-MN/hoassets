@@ -27,7 +27,7 @@ const TRIPOD2 = function () {
                         <div className="col-xl-2 col-md-4 col-sm-6 mt-3 anime-2 center-card">
                             <div className="card home_card">
                                 <div className="card-body" style={{ textAlign: "center" }}>
-                                    <a href="https://drive.google.com/drive/folders/1Q1ktrd7QfcS_P0A79Jofoj6Cr7bKsysM" target="_blank" rel="noreferrer">
+                                    <a href="https://drive.google.com/drive/folders/1zH_VvlAEXhA7Ol2kL2Qhb_EtLPg6nsxc?usp=drive_link" target="_blank" rel="noreferrer">
                                         <img height="100px" width="100px" src="./images/t2.jpg" alt="Unleashed" />
                                     </a>
                                     <h4 className="card-title">PRODUCT PICS </h4>
@@ -37,7 +37,7 @@ const TRIPOD2 = function () {
                         <div className="col-xl-2 col-md-4 col-sm-6 mt-3 anime-2 center-card">
                             <div className="card home_card">
                                 <div className="card-body" style={{ textAlign: "center" }}>
-                                    <a href="https://drive.google.com/drive/folders/1N98MYZpE0Bm44PmryRFKjTmLSh86l5MG" target="_blank" rel="noreferrer">
+                                    <a href="https://drive.google.com/drive/folders/1xvpGtnkO2_p59MTVQvLTKMQWW4v_-U3j?usp=drive_link" target="_blank" rel="noreferrer">
                                         <img height="100px" width="100px" src="./images/excel.png" alt="B2B Portal" />
                                     </a>
                                     <h4 className="card-title">SPECS SHEET </h4>
@@ -57,7 +57,7 @@ const TRIPOD2 = function () {
                         <div className="col-xl-2 col-md-4 col-sm-6 mt-3 anime-2 center-card">
                             <div className="card home_card">
                                 <div className="card-body" style={{ textAlign: "center" }}>
-                                    <a href="https://drive.google.com/drive/folders/1BOmfZF_WRmbfKXZN61TnxmnBsBlX5R7X" target="_blank" rel="noreferrer">
+                                    <a href="https://drive.google.com/drive/folders/1foQQ7Lb9kh9lodYICAPXOWeUZhGS1dUf?usp=drive_link" target="_blank" rel="noreferrer">
                                         <img height="100px" width="100px" src="./images/b2b.png" alt="B2B Portal" />
                                     </a>
                                     <h4 className="card-title">B2B PICS</h4>
@@ -69,7 +69,7 @@ const TRIPOD2 = function () {
                             
                             <div className="card home_card">
                                 <div className="card-body" style={{ textAlign: "center" }}>
-                                    <a href="https://drive.google.com/drive/folders/1JgLmQeck02b-chQjiA7fkuKZClT39ymK" target="_blank" rel="noreferrer">
+                                    <a href="https://drive.google.com/drive/folders/1hm9nAkOI6-e5s0U5t0QnTiOWEnNstu2Y?usp=drive_link" target="_blank" rel="noreferrer">
                                  
                                         <img height="100px" width="100px" src="./images/um.jpg" alt="B2B Portal" />
                                   
@@ -94,7 +94,7 @@ const TRIPOD2 = function () {
                          <div className="col-xl-2 col-md-4 col-sm-6 mt-3 anime-2 center-card">
                             <div className="card home_card">
                                 <div className="card-body" style={{ textAlign: "center" }}>
-                       <a href="https://drive.google.com/drive/folders/1kvN8lbVzDLFw-3g81LbdYBhz8_txLJXJ" target="_blank" rel="noreferrer">
+                       <a href="https://drive.google.com/drive/folders/1BT4bmobJC4F6Yx4JUaLThCo2sym8oLgp?usp=drive_link" target="_blank" rel="noreferrer">
                                         <img height="100px" width="100px" src="./images/smp.jpg" alt="B2B Portal" />
                                 </a> 
                                     <h4 className="card-title">SOCIAL MEDIA POSTERS </h4>

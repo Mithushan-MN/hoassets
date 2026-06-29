@@ -156,6 +156,9 @@ import MAG13 from './components/Magnetech/mag13';
 import MAG14 from './components/Magnetech/mag14';
 import MAG15 from './components/Magnetech/mag15';
 import ScrollToTop from './components/ScrollToTop';
+import Ne25 from './components/neos/Ne25';
+import Nh25l from './components/neos/Nh25l';
+import Nh35l from './components/neos/Nh35l';
 
 
 function App() {
@@ -169,6 +172,11 @@ function App() {
 
         <Routes>
           <Route path="/" element={<MainPage />} />
+
+
+          <Route path="ne25" element={<Ne25 />} />
+          <Route path="nh25l" element={<Nh25l />} />
+          <Route path="nh35l" element={<Nh35l />} />
 
 
           <Route path="lynx" element={<LYNX />} />
